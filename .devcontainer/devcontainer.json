@@ -1,0 +1,7 @@
+{
+	"name": "ReadQR",
+  "build": {
+	  "dockerfile": "Dockerfile"
+   },
+  "remoteUser": "node"
+}
